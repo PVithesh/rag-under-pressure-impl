@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+NCERT_RAG_DATA/
+generated/
+*.pdf
+*.jsonl
+*.png
+*.jpg
